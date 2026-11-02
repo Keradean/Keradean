@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-labelledby="title desc">
+<title id="title">Tech-Stack</title>
+<desc id="desc">Abschnitt: Tech-Stack</desc>
+<defs>
+<style>
+@font-face{font-family:'f-semi';src:url(data:font/woff2;base64,d09GMgABAAAAAAUoABAAAAAACHAAAATOAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVFoAdBEICogkhwsBNgIkAywLGAAEIAWBOgcgDAcbpwYgjsQ4FvIPFQYyCIg2bfZYJIfWzK+qQKxKjRBXqKsQ64sr/Q8Am3r+791rjzpxIHuBpXR7zbFBMuoktPcfmxd9wegD2lc3pSLDCYVAm0bd5bdyBGABr6cgEJgQCEClNnURg4aMcmFCAoRCACBJNaU5iqQ/W7wnPZHqQojJUt9SiUQP+k7yObAlpFKec1LZGESvo/eUgACvNME52skt6pNuvPV/RTC9p6wDBIAcpw8C9bF8dEoHVA7WaY2SlJyWK7pDljcmXQjEPzBLCA0FAxWpiwAQvVMISEzurEQCOhQU0R9AFkOBzVUiREumneNAh6Q+bXDhYQaziCGO9BAoCHDeZuhr7zphj9122WGbdQnwuwQiFMIOCMwAVAWqgRgO4hsAQAKgIhAoCAQCHQoCpCqlxaBKg6WTqXnFps2rGaWUDpljy7NnYxVqhLBgjlasOpcqWrOKWZhRRbjASDgBqwzoBkxLihLPT1jycVm4tRT55qXl5SJQltvDy8pCMAEFaL3bYgXqkpIS/KnBXYoJ+EtK8kQlLCZLmGeJWF8e4eGXQgTcXTu8fD2wuFSFeoxUhm9uF+seJfWN75W8wn+7NGEx4m31O8qc27WjLHgSaAXlxeX13CUQCpFlFeAQFVzHaBAby9t1vjhpybNKtTyFtOgDujqvzuy1xqgx5QE51tkRvjxsYqLV5H8tjD9s5j5XMoxlgn6QfoFdpzB9eKreIjRNKy8r7K9pb8qL0Oh385b/VuhmGiGHpmn+W7f6Ffk/1HaFuunWLrZhWn1tmlbU78PMsetm0XSsmrYq+B8kT2NH1ZMicUVQrjfox02IX9Y1MmpB51EerYc2MruLq/KBFnfavb67Y96y+78nbN/9Q+LC+0pAhM3clJTnzO00ILJn76GjMzoMtC9vFFV5x8CcWYOWTpm/4OG/ichzP3689+NnP6o/dqNK7KGRnrUJUwbnZA/b2GSc0aNm2Wc0MXRpPcLdTOs3pWlP7cKPTWrOnLfg1qBM165mgchRq3yf/bU5rNA9trBd5Zvj0vv29fb1P/YPswxTzyyc1HhKp3YhZ31mVt393Yo54sjRB/gBu6fu7lAwZcJ8+4Rfmy5pPnj36FrtozIn997j8xqwD4xqP6bWmebDl/3azOZyLiiYtqcTcVUP/Lg8EDo2v/L1qu2+S4OWLRkbXDFmzakKWR2n9FqaOsrtyhrdd8H4JN7BK/3Dw3tObjBAs33XpPqkOUvvj2Z+YI6CPsi6Bm1XXli9OPWoZ+rVhVd1a1NTC7yDYnv2SSEpulvTddc7fFevy7l26IMLftTlhN9PnP/tGC0aj3ta9HSfTWnWq0nvSucr1nvkizC13H1w82o6TgiWbS8DIHQrAUgGzDDuPDzV3vs3k84EwMeZC1e1zu1/vfgvuvI+05f3CAy3gJtLXyVGgPr9z25gWbNeE8P07YjW92CkXMwIuQmnPPJiSpgni/5GCVJJd5xF4s9AAGbmYSEZIwKIqUlGotEhZBgKNkiZhMCCjdgZBzWJ3alOS2JvTAwgalgY8ZX6oxLOBGbhJYN4PKQSwSx8eIkhHSezSMDHAJKIZyZjSSYdHzPwEE99nPjIZRYd6F5EDycdFt3YBJJIwEMiOgD4/21OguJLIjT/cjkA) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes mL{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(331px);opacity:0}}
+@keyframes mR{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(-331px);opacity:0}}
+.dotL{animation:mL 4.5s ease-in-out infinite}
+.dotR{animation:mR 4.5s ease-in-out infinite}
+.f-semi{font-family:'f-semi'}
+</style>
+<linearGradient id="lL" x1="0" x2="1"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+<linearGradient id="lR" x1="1" x2="0"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+</defs>
+<rect x="40" y="34.25" width="340.715087890625" height="1.5" fill="url(#lL)"/>
+<rect x="619.284912109375" y="34.25" width="340.715087890625" height="1.5" fill="url(#lR)"/>
+<circle class="dotL" cx="40" cy="35.0" r="3" fill="#c9b8e8"/>
+<circle class="dotR" cx="960" cy="35.0" r="3" fill="#c9b8e8"/>
+<rect x="396.715087890625" y="10.0" width="206.56982421875" height="50" rx="25" fill="#2e2456" stroke="#9d7fd4" stroke-opacity=".6"/>
+<text x="500.0" y="44.5" text-anchor="middle" class="f-semi" font-size="27" fill="#ece8f5">Tech-Stack</text>
+</svg>

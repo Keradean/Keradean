@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="204" viewBox="0 0 490 204" role="img" aria-labelledby="title desc">
+<title id="title">Green Horizons</title>
+<desc id="desc">Green Horizons: Nachhaltiger 3D-Stadtbau-Simulator. Unity 6, URP, Team · 5 Personen</desc>
+<defs>
+<style>
+@font-face{font-family:'f-reg';src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'f-bold';src:url(data:font/woff2;base64,d09GMgABAAAAAATIABAAAAAACEQAAARtAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVFoAZBEICogQhmYBNgIkAzQLHAAEIAWBJAcgDAcbagYgjtEny4iqqsdTQ4RDRPD92r/1uXPn5WGQQBEpYFRfRyXCp+ISB+SSBUVgyW2t2xmebv67UaxmXWMYRH6BU3PLiEg36f0RsbZBoolHGkciRY6QlhFvJsk8ZCoJ22wUjlwQHN30dL9+HVWgDUiSkIWaphBoGmq4WLve3B6QyVD9BySi8SZKjdGcPhAZDNiEKO1zOTEtgpJyTj7CU6qQPvuU8mPKgtXNCLijbdst7ECrkW52W/2/N/WfUyUgIC8tzzFSWwh1BfoqMFU6dz4iHlLj2jHfSAgSf8KcDUIgUNPbcAGx3ECEIOalRUAhSbEKQIBEc3vQybItgJ56KjDSRl78hIgQX1VB8gbsYOHfrf6s5qvmqqGqraqrUgG7DlH91wOhAwajH7GAeIc22qApSnSUk0QxkZs5t2seqbUn+mSZtScdkxQV1Y3uCT1iUUdzd1Bp7UvUxY4mRCNNrRHTjF0Cn10BncqrcF3YmDQ+SDe6Ht2KtNuPWwVXEO6kar+W1My/vHQ/AKLM69ejL6iH+989aCV0iHqUnRtt4u75TJcOlFGuX8+lZ9DvSJvGAV2MwF4iuUXeqZ/KVCSwt6mH5HbpOivr4nH/se3arjJte1BH1opPCRN0u93Ovl34LXTqGkfHJtGdmHaZrjbg4NCySQu6FjTRy2W0bnVpgelyiLppraOg/tsL3lywEn1ev3YXiUDcuH4PIOi+Xk1d/b9iJarNgmVkdUXKCT1AtP43/2prtATDh8AgUnQfrKKtKyl3tBRTSq4pFAPkfut/vnRxzOnl+5ew1sxOyh2TwdygBZqwhdcXwnY6/vzIuPFo7J3GBuzdiegE/0ZLh2KMPkney5ClpR524XpwE/G3s+FUWJFe0JyY1Bjg3r/rY2HGn97uzL9vSprClk0LSiyOMmx6F9lyZOxU4/yQ5mb+KPVoqwxYOzkcZanmxHvwXYe5Py63+tgORCwV1wLPjngfy+KFmMbKFEzXl4T34VznswbEo/18wtx13BWVfQGmf8fnwqw/vX1Zf6mwo+tjoaevNwRocedbc39r9TIc7gUogrlZgLVaKR6nVkY/HEQs5V0g5TqYhcWzfxJIjJuIhVZ6qan5m6GB5IDcC+vUOurAoUzURscs0PYeOgqShkr61ItCjbwtjQm+oTWHtgU5O9aRFRReHabbWEtrM1cdeQmUij71zvhWvvqS6MCElhswCHjNmkdM/8+lI8LEku5vvZ5sG3mgUSgP2JCi4KOhAcl4JWra/6jDfiCeE//97wUIZKs3nz6f5kGr9S9ZUQd/XM0ppeM2/ez+a8vURPYJpJBA8BHy9NsnIH33qAYwWKdcGcblBxblTTdzE1ibaOyfrEv5LLFhbcFJ/2YJmV0FxAG4CELHY23nkQowhNp1sw+hyA1JnaVGhLZ65byUZKGB+qKW46ZKVqIydz+rUFgJJUQgT068+PHhK5KVUJH84GEF4rOdn3heFMy9OCYidaIfsxUiCFYwQqDi9wnSX8X/rBdERQAA) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,30px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,-25px)}}
+@keyframes d3{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,35px)}}
+.b1{animation:d1 16s ease-in-out infinite}
+.b2{animation:d2 19s ease-in-out infinite}
+.b3{animation:d3 13s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12}50%{opacity:.85}}
+.st{animation:tw 4s ease-in-out infinite}
+
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+.float{animation:fl 3s ease-in-out infinite}
+@keyframes fg{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.75)}}
+.flag{transform-origin:20px 5px;animation:fg 1.4s ease-in-out infinite}
+@keyframes sp{0%{transform:translateX(4px);opacity:0}30%{opacity:1}100%{transform:translateX(-6px);opacity:0}}
+.speed{animation:sp .9s linear infinite}
+@keyframes wh{0%,100%{transform:translateY(0)}50%{transform:translateY(-.8px)}}
+.wheel{animation:wh .3s linear infinite}
+@keyframes tk{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+.twinkle{transform-origin:31px 9px;animation:tk 2.4s ease-in-out infinite}
+@keyframes ar{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+.arrow path{animation:ar 2s ease-in-out infinite}
+.f-bold{font-family:'f-bold'}.f-semi{font-family:'f-semi'}.f-reg{font-family:'f-reg'}.f-marker{font-family:'f-marker'}
+</style>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e2456"/><stop offset="1" stop-color="#1a1535"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#9d7fd4" stop-opacity=".55"/><stop offset="1" stop-color="#9d7fd4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#6e6ac5" stop-opacity=".6"/><stop offset="1" stop-color="#6e6ac5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#c9b8e8" stop-opacity=".35"/><stop offset="1" stop-color="#c9b8e8" stop-opacity="0"/></radialGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9d7fd4"/><stop offset="1" stop-color="#c9b8e8"/></linearGradient><clipPath id="frame"><rect width="490" height="204" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="490" height="204" fill="url(#bg)"/>
+<g class="b1"><circle cx="80" cy="30" r="200" fill="url(#g1)"/></g>
+<g class="b2"><circle cx="450" cy="204" r="190" fill="url(#g2)"/></g>
+<circle class="st" cx="54.1" cy="15.2" r="1.5" fill="#ece8f5" style="animation-delay:-1.73s;animation-duration:5.3s"/>
+<circle class="st" cx="11.0" cy="92.0" r="1.0" fill="#ece8f5" style="animation-delay:-2.36s;animation-duration:3.3s"/>
+<circle class="st" cx="159.2" cy="14.1" r="0.8" fill="#ece8f5" style="animation-delay:-3.76s;animation-duration:4.1s"/>
+<circle class="st" cx="146.2" cy="14.0" r="0.8" fill="#ece8f5" style="animation-delay:-0.74s;animation-duration:6.0s"/>
+<circle class="st" cx="414.2" cy="32.2" r="1.2" fill="#ece8f5" style="animation-delay:-3.58s;animation-duration:5.9s"/>
+<circle class="st" cx="245.4" cy="188.0" r="1.0" fill="#ece8f5" style="animation-delay:-1.21s;animation-duration:4.8s"/>
+<circle class="st" cx="247.5" cy="118.4" r="0.8" fill="#ece8f5" style="animation-delay:-1.92s;animation-duration:5.2s"/>
+<circle class="st" cx="200.0" cy="132.3" r="1.2" fill="#ece8f5" style="animation-delay:-2.20s;animation-duration:5.1s"/>
+<circle class="st" cx="216.3" cy="103.6" r="1.0" fill="#ece8f5" style="animation-delay:-2.08s;animation-duration:4.2s"/>
+<circle class="st" cx="240.2" cy="15.4" r="0.8" fill="#ece8f5" style="animation-delay:-1.23s;animation-duration:5.5s"/>
+<circle class="st" cx="299.0" cy="116.4" r="1.0" fill="#ece8f5" style="animation-delay:-0.67s;animation-duration:3.7s"/>
+<circle class="st" cx="15.8" cy="46.7" r="1.0" fill="#ece8f5" style="animation-delay:-1.62s;animation-duration:4.0s"/>
+<rect x="28" y="30" width="68" height="68" rx="14" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".2"/>
+<g transform="translate(34 36) scale(1.4)" fill="none" stroke="#c9b8e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34V20h7v14M13 34V12h9v22M22 34V18h8v16M4 34h32"/>
+<path d="M16 17h3M16 22h3M16 27h3"/>
+<g class="float"><path d="M30 6c-5 0-7 4-7 7 4 0 7-2 7-7z"/><path d="M23 13l4-4"/></g></g>
+<text x="116" y="60" class="f-bold" font-size="26" fill="#ece8f5">Green Horizons</text>
+<text x="116" y="88" class="f-reg" font-size="17" fill="#c9b8e8">Nachhaltiger 3D-Stadtbau-Simulator</text>
+<rect x="28" y="142" width="74.0" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="41" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">Unity 6</text><rect x="112.01708984375" y="142" width="55.1" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="125.01708984375" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">URP</text><rect x="177.14453125" y="142" width="152.5" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="190.14453125" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">Team · 5 Personen</text>
+<g class="arrow" transform="translate(438 142)" fill="none" stroke="#c9b8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="16" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2" stroke-width="1"/><path d="M12 20l8-8M13 12h7v7"/></g>
+<rect x=".5" y=".5" width="489" height="203" rx="18" fill="none" stroke="#fff" stroke-opacity=".15"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title>
+<desc id="desc">Link: LinkedIn</desc>
+<defs>
+<style>
+@font-face{font-family:'f-semi';src:url(data:font/woff2;base64,d09GMgABAAAAAAQcABAAAAAAB0AAAAPBAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVFoAZBEICoYAhHkBNgIkAywLGAAEIAWBOgcgDAcbiwUAHoNt2zgqplMxxPB+vc3RiKD9Xmfv3QsAq6i4pAiqikAYYMWKVIUkI8lVKALFwsf2G5RXVWeIE7TIgvCBT+sJYPofADb11KmaMTEXis2JHMHszmX12logNSzYe8A6wSNS7RUUStW2RmBWSdzYzV2+LI1gAFAU0YpuPSLos2Atcljb0BJcFToABH1WbUd5LhNfdYsMxnInrLi2O4stWLTr9SrgKTeUdxgpNW9qG1BUBPyI4yeMLHDeesHd5//LoecnVQkI1KOsW4AVQhE9GkxgYA11IzQinhyH2xd8IwlBLkW6BRIalC5j1iKQ3eQgQjaKLaBRlKgBCCj8vRb+HNNRMEKKgRV6DHnxEyC4QyU8AYpXZk1r0YhB9RGg3N1RYBjRD6bAJPgB2QEGrkP6RJQqJpptUvlMppA92mxhv3LZyHYmh8lcNhAnTpDEQhS+DRGi/zwlYljySezz0R8B+mLt6OK0Eto6mjvUk9nke9X9u8IEQYKIK8G1J/fukbT79wUFd+/uEbBEcXzCH7xzx7rg/n2SNtr8/LyN1CO2oo/X7wIjkZ2M8KwISsb7rO7ADQKeiOvDEPiIfPm+CaI4kbeNXwBTyBPY8ZeZgTnASqvtJOSvHbZXIfWralrrKLh/Rtflgt5P37+XrEbTD+6ngKb69nzqecW5aNxH03Tq+fOqKdMXdKui9c63yjuu62lXOkX1RTppPZfyTkpdSxkg1BUrXt4C67Ogd1EaL/lY9w9rJ7Ku50b/n3gV++96VrpT4ikTWwfeoYL287/hwSBTW/EPWnrXKtpOpTUgULklxsbKKspOqcXfT6kt2h4BU90fix4oBpdKvS5t8pvVLMw3uVVsXD4qiznofKog3NDKMsZIJdsyxkerJFXP+qTTBnVa/G7Lcsf0gitGyDxKmSLk/LGtlWcOvFt3ZHIfWJ8ptJ/ngr4Pv/w2KOtBOmX6g5LN7y2ZLssLH3BzXshZoCrCw5N8NP1PKodBVt+r2licUrIxU1W1NVM6ZWsB9io2uvRtosJ1yAu24E8rgurgWk6nhYtEaZPL4AL+3cop5adNv679s5/o5L7cJssQNmZ78qKD/v7zHADU39JEl9qptKY8/DtY1H6u8HGdeVxToNufy0/AXQT9HhO6iSMg1oq6nceQykMxRO4gBAOGlMOkVirHLbdTUcJ1UKEhdKRMauA7zZwXH1ECuQlnw4sfH74iWfASxI+6EIE8mQgVyY8HN4HWs+AnnpcDjs+yeiJD15eZCxHETTAG8P8RRsD8myiyziwCAAA=) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes sh{0%{transform:skewX(-20deg) translateX(0)}35%,100%{transform:skewX(-20deg) translateX(310px)}}
+.shine{animation:sh 6s ease-in-out 0.4s infinite}
+.f-semi{font-family:'f-semi'}
+</style>
+<clipPath id="pill"><rect x="1" y="1" width="148" height="44" rx="22.0"/></clipPath><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#pill)">
+<rect width="150" height="46" fill="#2e2456"/>
+<rect class="shine" x="-70" y="-10" width="60" height="66" fill="url(#shine)" transform="skewX(-20)"/>
+</g>
+<rect x="1" y="1" width="148" height="44" rx="22.0" fill="none" stroke="#9d7fd4" stroke-opacity=".6"/>
+<g transform="translate(24 13.0) scale(.8333)" fill="none" stroke="#c9b8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></g>
+<text x="56" y="29.0" class="f-semi" font-size="17" fill="#ece8f5">LinkedIn</text>
+</svg>

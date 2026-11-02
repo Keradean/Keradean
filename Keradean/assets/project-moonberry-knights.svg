@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="204" viewBox="0 0 490 204" role="img" aria-labelledby="title desc">
+<title id="title">Moonberry Knights</title>
+<desc id="desc">Moonberry Knights: 2D Top-Down Action-RPG in Pixel Art. Unity 2022 LTS, Cinemachine, Prototyp</desc>
+<defs>
+<style>
+@font-face{font-family:'f-reg';src:url(data:font/woff2;base64,d09GMgABAAAAAAmcABAAAAAAD+gAAAk+AAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVF4AgTwRCAqVaJIvATYCJAOBAAtCAAQgBYEeByAMBxvVDBHVrEopfhTGzc6TSuO1aI7dFTPTHIUqGs9lZ3dRJHiedGbvyyNHO2MKIhsCSF4ttkGqCKgKy3IIuiupPR/QthqM4qqDiLQL2m7A8xWrwK7Vy4zvfwD//v//3K++fdyjWoikTim797yxvQ35398w0YZHSiaSSSIS9XQO3Ur0UDpUHuqsSiqEBSI1+XovEQKEBBJbWAjRxrLUQBhMQ1Kr/4BBDAE4KERQThIruhFNsJYWWTJTHQpVuALrKzsq27HBbq9eAQdBIusVmy1jBXaACM0XCuJQ48Yz+fCoOqTLPPp/AjjfrN3MCDXGfl9Yh9CKzQ6OtArDvbTAWr5CFYnqAuvn+6tRgvwNswKqDxZBylGvMkkPhGGmygl0ku1g3UMxIX3lNRFLnkMTEKA4pTeiTsqCw/fZkja0oy8DGMwIxpBgJrOZy0JWsIo1pHOC7dLfZVzQApaQ9T9198Frf3nkoWEDevVo1KCemUmtGlUJAvxIySkaJNQR+pDW7oHRHnbb/NA7ELQm6TQCvHMQn4x9vSBKKxUKahUMRVSjSqpJsEoV1d6p1KRcoyaVlWpWORarHKugYg1qVId7rqNC6Ygb3UBYdEpCmElWOBDXEnKNiSvQkuSYSWJINBHIUCGppfp4xjVpne/7SeN58Q1OqCjpjb8/S+mXP2ZTRgQktN9Hb/Q+UvIp0yhZPyBlvLJoSMJY2Rcp/cxByTP59YmSjz/z0w6ukwYZGJKoAc5vjDJkUXYjJZ6n3ZKs4M8orewQXWQWLs1ctcgBpzQ0JpMDEYiIiNJ5ISEehEoipLbKXCmPDaN2k+6/fSljgiU+Sqq8nzM3tsZsqmd8I5C6KaqRzFpum0Fp0ediNanJZbcnrA2ezaMsNcctO2e94+VIoEfmWTsBXDe/O8SkbLw0z47V9n7nxUq7Rum5MbLYpdQ2Js84bpoAgCVqjCkYzx0H+WKlDaaeaG/smvHS6K6k9WDUbaKLxlw0Bday9Ebfb6XVYrKHycOo6XlF9r6YN6NLRCYbpyRT8bJx4piFThLONxMzC16YmgwrN+hJ/rODuPsE9OJ4IDrBaJtCL5CFOunzfuaR3xCXijc/VxVHoqfSGqajN3jeDJPsh75I+b0tlsXZpav6iUivqiE+B6Is2uRuvHr4idHJe5ceuoTz81LtdPr0wVz3i/piMDeyxfSh98NHJY9yD6GYAEFE+KPexaPwB30O5SwHDv3oN6NOnxmYuL0/Jfqhh8WFbpixffiXyN2hZd3/3n+s1/H9i/JX19ccP+LDlnuNtxRjmPVlBmuiVxi9wvTVBOt+Tj60eqhR/PJ1o2g1ckh5ElcZF9gzUTU8ljlCI+OmLqNn3cqKtkOGYuxuZWbSU5eHcpiacQxkgiKouyL+JB5iFpide99naax6utSoZ5mtWnPSrU0dtYznL02s3V1zNZfA+j2SPDysj00+vgppEL18XS9agRzUniVVJQZ1TQg+MJnMUAfyUldx0q5nxtgND8Xa3srKjj0YFHo0NQMx7azuqxg3qQBanBW26DdLzmzZ+DBSdjk1VX71YVRjhFmlMjDxmVIpPj2Xqd4D1i2pxPYEatm51DTF6YfyxtI6o0pPIMRJpIREA0WN855KuV/5lZByyK5a8yE45ZBN0gFryXRt6Q5Xv0qss5ZNojsm7xROaV83svE4kh+Xgjz335f/KCBhwFJ7C626HpfpnruXE0KmSpyTt2LHFy4jjc/bFePCzPKMjj/8UQ7Wa1uYg83XwbrF4v/F8KFym02G/n3RdeREsGtdu1tUZJu7izn4BHK9SP/eKgMuTg1sZHobQ9xommhC4XymvXcoMly53LZ/Bze/DUy2fB2Jcat51XzvjMjObW4Y/bxYLrsg7H5bocMSLjdpC7bMJ41BjCIUNBEmOo6V6MffZUvw1L3bdjB8loC0svGRLhbV0Bxr8Uhn5Oeu1PD52om05sVN6yjEzU6zt4Xo5eQhpZw8qJOFbnOeTd66loE0L55I54dpRXmrwbty5XN91P8NDZGWD3LzXVv2ZKSyL+cRvQssOR1DSHXprt5eOjd6uZtrBK+pUOpLCF7KZG5rXjxNFJXSTwPKjn2dYP2+M2fRBuNQYpy8ydl9UDfY1ZyYYtBwYvHUFDCO6eTApD2XShgAen8t8DE2TeypSt5OiSzJm6yaOYntp/0PI/Wo4Ls2JD7pfBCZ5ufICN6zM5R8tuOTa7TCDafcRQyXds3ZxGkCh1qRU2OmzomOhBsf60B4c0Ms6o0F5aEGGWlQriAhBnnowfwiUHAYrP8+1zpOQBfHYbyzL2WF/d/apoVL2dke8RiG1AfN6LjcNzuIMhQWRu7PDvDzzfKl9EVFUQZz/ME4pqnRYQ7f6OM1ef2FLsXzRfTwvQQVuwMWD+AUYgubxnQSyTswpAlE3qz8PoLtfH1JbgroKk7iIGkPZ/rs+VYzb/Zs3a5vNQJTHg4l4cxP0id37lzD7q81A2gMYT+CLt3nyfRlpUtrJvFXTOQtq11WNpmm/wzbb0VA2iGXC1nXNrDY2ctxzitw1OyNLN21M9Veyd2y87U/1jOYaXoXPSVtA8P8AzL3LSjmz+COxQyeRl7sP0PNP/Q6c6H7xgMzHXf3bm7TgQXubzIPzKn9O1fgLIvczFyJdYDSCuZXPTHCjx9jhK/7TKY3fdHCjx+iRa96zLWhxToueniEOxoooUhCPXfUyDAXfbOQtfnrKOFEWerWSDKXqo3bw5fGU4iJ0q70iLOXlelp52SakQjBrlLDUGySyNVhwATrV50w6Uww5r/QBnqb9esphA0bBwD6EMGmEYwDIn9qSyQKQNt5if0zd0NXs6JfS/eisW7RXV8dSwdR/UibZgDDy36N+7toUo3dg2+j9GWkn1Xj5Hkcj+/ZqUBsZ57dRyi2mtW2Byq7D1rsj8BDhbNxrTB/Z1Mg2J4BYvshNKlAJCoaD5XvJa4DozwArcHoHvzoocysh0EumqxX/udnhInBZexWI9iuFrDeVqxWpyErUAkZ1gYAAFCDAphHMqNYge1nkqLr2TAKS0TlYREBJJUIISKxXWAaM2J7gB3tWB+mS7e99cWBQfDwwQ8NwXigRPwtDvDDn7ORDwFjXurIYObBTx6JD+vZFkRFjbx6HjJCsMpQLBFZ/XtaNh375f+UdqscAAAA) format('woff2');}
+@font-face{font-family:'f-bold';src:url(data:font/woff2;base64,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) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,30px)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,-25px)}}
+@keyframes d3{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,35px)}}
+.b1{animation:d1 16s ease-in-out infinite}
+.b2{animation:d2 19s ease-in-out infinite}
+.b3{animation:d3 13s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12}50%{opacity:.85}}
+.st{animation:tw 4s ease-in-out infinite}
+
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+.float{animation:fl 3s ease-in-out infinite}
+@keyframes fg{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.75)}}
+.flag{transform-origin:20px 5px;animation:fg 1.4s ease-in-out infinite}
+@keyframes sp{0%{transform:translateX(4px);opacity:0}30%{opacity:1}100%{transform:translateX(-6px);opacity:0}}
+.speed{animation:sp .9s linear infinite}
+@keyframes wh{0%,100%{transform:translateY(0)}50%{transform:translateY(-.8px)}}
+.wheel{animation:wh .3s linear infinite}
+@keyframes tk{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+.twinkle{transform-origin:31px 9px;animation:tk 2.4s ease-in-out infinite}
+@keyframes ar{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+.arrow path{animation:ar 2s ease-in-out infinite}
+.f-bold{font-family:'f-bold'}.f-semi{font-family:'f-semi'}.f-reg{font-family:'f-reg'}.f-marker{font-family:'f-marker'}
+</style>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e2456"/><stop offset="1" stop-color="#1a1535"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#9d7fd4" stop-opacity=".55"/><stop offset="1" stop-color="#9d7fd4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#6e6ac5" stop-opacity=".6"/><stop offset="1" stop-color="#6e6ac5" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#c9b8e8" stop-opacity=".35"/><stop offset="1" stop-color="#c9b8e8" stop-opacity="0"/></radialGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9d7fd4"/><stop offset="1" stop-color="#c9b8e8"/></linearGradient><clipPath id="frame"><rect width="490" height="204" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="490" height="204" fill="url(#bg)"/>
+<g class="b1"><circle cx="80" cy="30" r="200" fill="url(#g1)"/></g>
+<g class="b2"><circle cx="450" cy="204" r="190" fill="url(#g2)"/></g>
+<circle class="st" cx="110.8" cy="180.7" r="1.2" fill="#ece8f5" style="animation-delay:-3.20s;animation-duration:3.6s"/>
+<circle class="st" cx="155.6" cy="125.4" r="1.2" fill="#ece8f5" style="animation-delay:-0.35s;animation-duration:4.8s"/>
+<circle class="st" cx="325.7" cy="103.1" r="1.0" fill="#ece8f5" style="animation-delay:-0.99s;animation-duration:3.8s"/>
+<circle class="st" cx="13.4" cy="63.7" r="1.2" fill="#ece8f5" style="animation-delay:-3.39s;animation-duration:4.5s"/>
+<circle class="st" cx="204.6" cy="120.2" r="1.5" fill="#ece8f5" style="animation-delay:-1.81s;animation-duration:3.7s"/>
+<circle class="st" cx="478.8" cy="105.5" r="1.5" fill="#ece8f5" style="animation-delay:-2.80s;animation-duration:3.4s"/>
+<circle class="st" cx="326.7" cy="22.2" r="1.0" fill="#ece8f5" style="animation-delay:-2.54s;animation-duration:4.3s"/>
+<circle class="st" cx="286.7" cy="126.7" r="1.0" fill="#ece8f5" style="animation-delay:-3.62s;animation-duration:3.3s"/>
+<circle class="st" cx="369.6" cy="123.2" r="1.0" fill="#ece8f5" style="animation-delay:-0.49s;animation-duration:5.8s"/>
+<circle class="st" cx="146.7" cy="14.7" r="1.2" fill="#ece8f5" style="animation-delay:-2.79s;animation-duration:5.7s"/>
+<circle class="st" cx="461.1" cy="13.3" r="1.2" fill="#ece8f5" style="animation-delay:-1.29s;animation-duration:3.5s"/>
+<circle class="st" cx="418.7" cy="135.1" r="0.8" fill="#ece8f5" style="animation-delay:-1.17s;animation-duration:3.6s"/>
+<rect x="28" y="30" width="68" height="68" rx="14" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".2"/>
+<g transform="translate(34 36) scale(1.4)" fill="none" stroke="#c9b8e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7a12 12 0 1 0 9 19A10 10 0 0 1 24 7z"/>
+<g class="twinkle"><path d="M31 6v6M28 9h6"/></g>
+<path d="M12 31l10-10M18 21l4 4M11 28l3 3"/></g>
+<text x="116" y="60" class="f-bold" font-size="26" fill="#ece8f5">Moonberry Knights</text>
+<text x="116" y="88" class="f-reg" font-size="17" fill="#c9b8e8">2D Top-Down Action-RPG in Pixel Art</text>
+<rect x="28" y="142" width="130.8" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="41" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">Unity 2022 LTS</text><rect x="168.834716796875" y="142" width="114.0" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="181.834716796875" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">Cinemachine</text><rect x="292.797607421875" y="142" width="83.6" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#9d7fd4" stroke-opacity=".55"/><text x="305.797607421875" y="163" class="f-reg" font-size="14.5" fill="#ece8f5">Prototyp</text>
+<g class="arrow" transform="translate(438 142)" fill="none" stroke="#c9b8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="16" cy="16" r="16" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2" stroke-width="1"/><path d="M12 20l8-8M13 12h7v7"/></g>
+<rect x=".5" y=".5" width="489" height="203" rx="18" fill="none" stroke="#fff" stroke-opacity=".15"/>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-labelledby="title desc">
+<title id="title">Aktivität</title>
+<desc id="desc">Abschnitt: Aktivität</desc>
+<defs>
+<style>
+@font-face{font-family:'f-semi';src:url(data:font/woff2;base64,d09GMgABAAAAAARoABAAAAAAB7QAAAQMAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbIBwqBmA/U1RBVFoAZBEICoZkhUwBNgIkAy4LGgAEIAWBOgcgDAcb5gUIBh543LT3Q5CGQDtztorYNjJzxCbizk6FCj1xzXz3Tv9Y2aJsbtZoLzq7l++pCQXYCzC+aCxa2ygMFIJsusGCWhAi8XwzFenosLkUAlABAIHAgug4tJAoNKU5qmPnnj4syAC6jrgzeRIpSJPZJwydMYmGMQ5aNqZJIYxgzJdfBfa5lvQql6XdaYwG2lgZMCAX8nh7eQnj4FNz+P/aYHlP2gEIANlljAAO1DlwQ6iuzZOBNHnK9HmiBGaPHjNDCMSvmCahIWGi9mQFAKI14eACXSCFAAMSkmgHkGaQgAEphP+GjAuIIw4D4KAdYxnPDGbxqa4XBfpXeljff7Jtu75Nb4EATMzUdWIBgQpAwzXzHYiBlKyLaClISHoK8eaXCEBCyIosqyZFNql2OaW2bJZlOc6uqupc+/zYOdiEEhQq1n6SzeBThDcrWIUVRQSiJAF0Pk1g2JyVJ/Ace7DOt81V51W/HbBW1vjm9Be1GLquulosjUajwWj0dSGWooayrrKyaQBGreurJA9ZEcqFggush0LseAEenPBM5RsseVJljbFZRhuso21jlDHzbXNto4Jj52MX/W2WJW9a1z+f7L9RqayrFrZ5toFVVX4lGg0Ots2ZXwSXDhhlSaVKA/VenEuPXMHy4ZUWa9A0LVq9qJ2m1UQXo+F8HF4S1h+j4Raapi0Jh52L4YfaEb2lwkfuGoY4tCHaYueHV+DI48UdbBmyxf6kKUNIc5yMeFoWRhLilluS5vhS8sOt85640xJmxuVb7BNr1Boe1Rt3psfQ7RMHdZo7p+vuRJd5qDI7dniiqTCjuz9Zcw5KKtNu/ZjYeMSKVeGOs3xHkpeGem4Z+9lfe2MW+fssyq772DWjbdvRbZe8uKSr2lW5tnpAwqD8bN3rYIVLcjG5X3HSjoe537UovJGNMSJhjNyd+Pulm79dIDXB9fLil0/YpeTyxNZ1btZu8cLYoCXt6Om9W3nU6BlX3Rc9LUfmv954jLPxmLzXHKNe8NRqVOmioOMv5W5XaZm7T3m5q09Zqcv1A+NuO+1KLfl7Z9Bb3jrodjpD7tblIS+mJCTAhBIh0vgZ6280BOiufy0bTWYmgThosn5xBQHItG9fP+ubwbGtf7MYLAB8PGv1Fu88+Ndr//Wre8Ly5ecrBxDw3eP1xkS83/8chky3GjXR1fg0afJauu9iSWESf4W8eA4pQh35IK3EnwDCwNzFWmUFKlMwD4ibUWb6YUDIMUjYgYyEQMWuLCCOxsoSGpKmbI2F9koNle57aIdCAA8jGc1MJjCUaQQZyVhGM4YZeKHCiYylPZMj7RH0YQozwHCGMnDgpaZ5jCSXEgJRN2Y4wy/zMJmJDGUSBgD4/20uI8V3hL7yirwRAAAA) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes mL{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(352px);opacity:0}}
+@keyframes mR{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(-352px);opacity:0}}
+.dotL{animation:mL 4.5s ease-in-out infinite}
+.dotR{animation:mR 4.5s ease-in-out infinite}
+.f-semi{font-family:'f-semi'}
+</style>
+<linearGradient id="lL" x1="0" x2="1"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+<linearGradient id="lR" x1="1" x2="0"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+</defs>
+<rect x="40" y="34.25" width="362.09228515625" height="1.5" fill="url(#lL)"/>
+<rect x="597.90771484375" y="34.25" width="362.09228515625" height="1.5" fill="url(#lR)"/>
+<circle class="dotL" cx="40" cy="35.0" r="3" fill="#c9b8e8"/>
+<circle class="dotR" cx="960" cy="35.0" r="3" fill="#c9b8e8"/>
+<rect x="418.09228515625" y="10.0" width="163.8154296875" height="50" rx="25" fill="#2e2456" stroke="#9d7fd4" stroke-opacity=".6"/>
+<text x="500.0" y="44.5" text-anchor="middle" class="f-semi" font-size="27" fill="#ece8f5">Aktivität</text>
+</svg>

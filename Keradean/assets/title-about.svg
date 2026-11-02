@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-labelledby="title desc">
+<title id="title">Über mich</title>
+<desc id="desc">Abschnitt: Über mich</desc>
+<defs>
+<style>
+@font-face{font-family:'f-semi';src:url(data:font/woff2;base64,d09GMgABAAAAAAUcABAAAAAACKwAAATDAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVFoAZBEICohYhzgBNgIkAzYLHgAEIAWBOgcgDAcb1AYgHge52egeSE47xaSJQTzgpn8vCdIgMxNYSTszxNtOVAT2xRUC2/3uBjyawSCwBIo4lfofADb12ZrpAjkSElHKGrM3BWaL5Jo6WaFafY2nByKhX7gXUr1tyywX7RHI9DyDffYbDgLYAQBlqlsQ0tCRw4FOcSVJi1YdgljRAFIAgMKtqDJlMeeg7qOGUJhIYL1mqqpEMYGpnvYY2OCKKY85qqzNYVJRKOarAO8J/+4Y4BqlvWu59n9esL6nrAIEQPOaXgCl2REEKyqQnwpUpwwdNnKCNIaxp98oEeRPmGcTAwUzeZUkAOImLxAEpL4SBVQUFMkAQABQ4HC7uCwNbzS33CA+lNZTb/0NNsK7qVQj9KD2+93UN6ntttlik3UqEiwqSOl55QIEJwDFQUGIF+RjoCjID0CnJxWkUO/6ADxPTdc0u1nXzPaChXJXrFxIq5rfbrePd07MNQ6H6BGxY4srDjWoi/Tq2MSGLmGCjzAALC/qAtiYNG68we/jhFgc5mmvX9sWJpOR59WHsiyRqKmjT3RotqMNjcjr1yzfqzCpMj2R0BeEVoowZv5tmf4OpeV1KLgl8SIL51VfJkuFXhmImdgCuSNP8Bgj2ZespVoDNftEh6YnM2h20wDN2NIc1ofXFsvBZQ+50yS0aTpG9mHT4u0KrIGrExckZLrCa8zaw6nUiXimbzuG9cNjpeZhjJFMTMkwjDfJqRg8/9q0a6mrGVwsi8LINc/UnvnQ2JZS/7VtaFe30kY3Y6rnwyi67epUMLqs2zLnxwzrxtcFzuSat/rnrY/TznYJLF8T6Nd3bcC3vMtZ/fHW1T875/E4f3yyq3N0suPIf5heKPXSJnaMTnLlzHwye9x/Z06O/v/pvPuvQ6Pjzbb3H+DeOjoWDo2JpG8dNDB929gYvWr7d0tmyIGDE+0NtnfdXmdyF//sXP5fKy6o3HJ7x2K1Y2Ny3Dv69xUkNxir3anYicptF/1ayRkMzJncbUc9BtaeHxdPTx3aNOXrZZv7n2uxaEHnF0s6rTiWZ2zdLq6FIzqEgmM7ps9Z/2PflkuntQ03zSmTaTi/q1A4e8bC2x2ZPX2GgukFq8rUXHpm+fwRB7t3vTj3orpyxIjJfVsMaNpsOLO8ipdZ3l8tar7CXXtNmONqN37D6mILShXMGThtbUak17ZI9r7JnylX+g3v5vVkNajd1XPi3wfhAX0CTbrUb9y7/XZmef8+p5fourR3j0Jl8377SytLuZZDXJ5B7WdRf/3i8nmbNPV1drm8nZs28Xp/gAg+FJ4CefJ7TyTgckd8Hk/U53ZFA5grIoAFO9NlBkCwPpYZx2/KAJamvja1ssxjCGSz2fb+twigkdldW9/smsv9m1W1AvDxmLnL3OHNfz35L55/l/XLj0wjgMBnzVPgEhi//zkP63WYDGljes3Se4X2HbO0dQTyQBN/xSxFZwhzlqUCXS36F/InQFTGE8DJLOwMY0EQA7TOQpyKaGkoOCGUE8GOk1+f3IryG1NYVb4bK5l8AzvtTjMDnTC/3voabZDuRojorb+++hkloLfB+ss0lCDeS2fDjIr21L1HSwuEPRP0VkdjSU5bo4BU9RtqMJAfQsV0/f82R6k9J6nZ1xYD) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes mL{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(340px);opacity:0}}
+@keyframes mR{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(-340px);opacity:0}}
+.dotL{animation:mL 4.5s ease-in-out infinite}
+.dotR{animation:mR 4.5s ease-in-out infinite}
+.f-semi{font-family:'f-semi'}
+</style>
+<linearGradient id="lL" x1="0" x2="1"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+<linearGradient id="lR" x1="1" x2="0"><stop offset="0" stop-color="#9d7fd4" stop-opacity="0"/><stop offset="1" stop-color="#9d7fd4"/></linearGradient>
+</defs>
+<rect x="40" y="34.25" width="350.022705078125" height="1.5" fill="url(#lL)"/>
+<rect x="609.977294921875" y="34.25" width="350.022705078125" height="1.5" fill="url(#lR)"/>
+<circle class="dotL" cx="40" cy="35.0" r="3" fill="#c9b8e8"/>
+<circle class="dotR" cx="960" cy="35.0" r="3" fill="#c9b8e8"/>
+<rect x="406.022705078125" y="10.0" width="187.95458984375" height="50" rx="25" fill="#2e2456" stroke="#9d7fd4" stroke-opacity=".6"/>
+<text x="500.0" y="44.5" text-anchor="middle" class="f-semi" font-size="27" fill="#ece8f5">Über mich</text>
+</svg>

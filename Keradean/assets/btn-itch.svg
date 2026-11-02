@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131" height="46" viewBox="0 0 131 46" role="img" aria-labelledby="title desc">
+<title id="title">itch.io</title>
+<desc id="desc">Link: itch.io</desc>
+<defs>
+<style>
+@font-face{font-family:'f-semi';src:url(data:font/woff2;base64,d09GMgABAAAAAAQAABAAAAAABwwAAAOkAAQAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVFoAXBEICoVYhGkBNgIkAygLFgAEIAWBOgcgDAcbbwVIjsQ4hvIPk00owfOUV71fqfRkqtMYLcxBFiRukE6A+h8AHfb095N/xwKkyrGLonxWBTKhDzybPVz69N1AGnw3HSjMNhuLQREbHMhlMsV8B3saBHABAIVCsBBsfAgCGNKQDilfsXp9HDTAfwGAAIZs5EBFNgt2b9O/JymCCKe1nUs1xga7sL4ELGUXdYldatGH2Bag0ICAP1G3Xo16nCYD/SNO/4sG55GaDwiArm1fBzLgIggOFhCLBeRB9erdb6iUgEGdOvcXQbr0b9NdPBQ+okmHAEg80YAgIEVUY8BCoaQMAAKAgvKs8KKmMhDEKTyXgXy0owu96P9fWHjnb7h7VlpqobkJqAmSWgwBgoH6cxAD3ALJD7jSApPIy09dE0QbrV2f0T43W3IdDuuw6w4JDgsNJiCmkbj4m6qAVd8Izxv84sdIw0CFhkbEV8a6InZ8GZ+gHlNv35cxD+74p90CsEH9lbev3zZTb95ktDHjn3bnxp30DW5ioZt2hwW0uePtoV17TDf6IwPOJ6l7SfnuzYalO+JJFu0eRlCaBZzR1/zTzmRvsP+myZSljWTGTCOjbw7TwKQxq3fjPN2dfjIeundujyxDO+/eGYVH0qnTo0//P5XHGeR53ujTp5NGdZ96q//36unV7zOtM3itvVFJT5+11adG3bXZrWfTjt6taZ9szduZY2XrtrHCF6xptabgiJZ1J4Tqfsk2NUeFNTVSF2gysEX82i6dRohvo0mBmqn35qgy/Uv2YP16E0e0XluYCWPGKuzrzM+Yb9bBOVP6bmvT6tikY9a8vn1HdCrftVRCH8bXVrXpkGzNu5lj2bZtrHB5zVqNCMLU9SaDWsav7dhZrINaNGlsLb22c8eQDYGcWWpfGHVhfVBlL501PuZAdPqzXRo5udZsWjKHwuFyzZuVbXy5sm9ElH6X1Khe6fhGdZKSGteJL924Hr5saMBH5FfCAD1BVvj87z0E0JT9WevX11ah+K+O5QDwfOCk2by64uflv01j1zsv9mEYQGADS3GdA8y3H+sAZGN7Ulkvpp6+yXhl6KkM4/Ul6qnrxKhOzJcfAAxBgLENl95EICBmnYqgKRaiI1EEQfuI4BK0FSFMKlsJUpDLFo9DWZuHS1WYZTA0pC4d6MQAutOGvjSiA13oRGf6U48O9KALZekVcG1PLXrTv9aONkctA/X03FA6UJASLLUq9I+EfqwuvehBG3piAcC/++wC/Yfl/4TpGQAAAA==) format('woff2');}
+
+text{font-kerning:none;font-feature-settings:'kern' 0;}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+
+
+@keyframes sh{0%{transform:skewX(-20deg) translateX(0)}35%,100%{transform:skewX(-20deg) translateX(291px)}}
+.shine{animation:sh 6s ease-in-out 0.8s infinite}
+.f-semi{font-family:'f-semi'}
+</style>
+<clipPath id="pill"><rect x="1" y="1" width="129" height="44" rx="22.0"/></clipPath><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#pill)">
+<rect width="131" height="46" fill="#2e2456"/>
+<rect class="shine" x="-70" y="-10" width="60" height="66" fill="url(#shine)" transform="skewX(-20)"/>
+</g>
+<rect x="1" y="1" width="129" height="44" rx="22.0" fill="none" stroke="#9d7fd4" stroke-opacity=".6"/>
+<g transform="translate(24 13.0) scale(.8333)" fill="none" stroke="#c9b8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.544-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></g>
+<text x="56" y="29.0" class="f-semi" font-size="17" fill="#ece8f5">itch.io</text>
+</svg>
