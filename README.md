@@ -1,61 +1,61 @@
-<h1 align="center">Hi, ich bin Dennis 👋</h1>
-
 <p align="center">
-  Game- und Multimedia-Entwickler mit Schwerpunkt Unity und C#<br>
-  Umschulung mit Abschluss Oktober 2026 · Team Lead bei <a href="https://github.com/Keradean/Green-Horizon">Green Horizons</a>
+  <img src="assets/header.svg" width="100%" alt="Dennis De Col: Game Developer, Web Developer, Linux & Self-Hosting">
 </p>
 
 <p align="center">
-  <a href="https://dennisdecol.de">🌐 Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/dennis-de-col">💼 LinkedIn</a>
+  <a href="https://dennisdecol.de"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/dennis-de-col"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://keradean.itch.io"><img src="assets/btn-itch.svg" height="44" alt="itch.io"></a>
 </p>
 
----
+<br>
 
-<h3 align="center">💫 Über mich</h3>
+<img src="assets/title-about.svg" width="100%" alt="Über mich">
+
+Ich bin staatlich anerkannter Informatiker für Game- und Multimedia-Entwicklung und habe meine Umschulung 2026 an den SRH Fachschulen in Heidelberg abgeschlossen. Davor war ich sieben Jahre im Handel, habe Kunden beraten und Abläufe organisiert. Probleme löse ich heute immer noch, nur eben mit Code.
+
+- Entwickle Spiele und Prototypen in Unity und C#, von Movement über Gegner-KI bis zu Inventar-Systemen
+- Baue Webseiten von Hand und ohne Framework, zum Beispiel mein [Portfolio](https://dennisdecol.de)
+- Betreibe zu Hause einen eigenen Server mit Unraid und Docker und hoste meine Dienste selbst
+- Arbeite täglich unter Linux und repariere selbst, wenn etwas klemmt
+- Nutze Claude und Claude Code beim Entwickeln und Debuggen und prüfe jedes Ergebnis selbst
+
+<br>
+
+<img src="assets/title-projects.svg" width="100%" alt="Projekte">
 
 <p align="center">
-  🤖 KI-Tools wie Claude und Claude Code sind fester Teil meines Workflows.<br>
-  Ich entwickle, debugge und plane damit, prüfe die Ergebnisse aber immer selbst.<br><br>
-  🎮 Aktuell leite ich das Entwicklerteam bei Green Horizons, einem Nachhaltigkeits-Aufbausimulator in Unity 6.<br>
-  🖥️ Nebenbei betreibe ich einen eigenen Heimserver unter Linux und hoste meine Dienste selbst.
+  <a href="https://github.com/Keradean/Green-Horizon"><img src="assets/project-green-horizons.svg" width="49%" alt="Green Horizons: Nachhaltiger 3D-Stadtbau-Simulator in Unity 6, Teamprojekt mit 5 Personen"></a>
+  <a href="https://github.com/Keradean/The-Fall-of-the-Horde"><img src="assets/project-fall-of-the-horde.svg" width="49%" alt="The Fall of the Horde: 3D Tower Defense in Unity 6, Abschlussarbeit 2026"></a>
 </p>
 
----
-
-<h3 align="center">💻 Tech-Stack</h3>
-
-<p align="center"><strong>KI-Tools</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logoColor=white" alt="Claude Code" />
+  <a href="https://github.com/Keradean/MKON"><img src="assets/project-mkon.svg" width="49%" alt="MKON: Arcade Fun-Racer in Unity 6, Team mit 2 Personen"></a>
+  <a href="https://github.com/Keradean/Moonberry-Knights"><img src="assets/project-moonberry-knights.svg" width="49%" alt="Moonberry Knights: 2D Top-Down Action-RPG in Pixel Art"></a>
 </p>
 
-<p align="center"><strong>Entwicklung</strong></p>
+<br>
+
+<img src="assets/title-stack.svg" width="100%" alt="Tech-Stack">
+
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="assets/stack.svg" width="100%" alt="Game: Unity, C#, Blender, Aseprite, MagicaVoxel. Web: HTML, CSS, JavaScript, PHP, MySQL. System: Linux, Windows 10/11, Unraid, Docker. Workflow: Git, GitKraken, GitHub Projects, Claude, Claude Code">
 </p>
 
-<p align="center"><strong>Web</strong></p>
+<br>
+
+<img src="assets/title-activity.svg" width="100%" alt="Aktivität">
+
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keradean/Keradean/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keradean/Keradean/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/Keradean/Keradean/output/snake-dark.svg" width="100%" alt="Meine Contributions als Snake-Animation">
+  </picture>
 </p>
 
-<p align="center"><strong>Creative Tools</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=7D929E" alt="Aseprite" />
-  <img src="https://img.shields.io/badge/MagicaVoxel-%2300BCD4.svg?style=for-the-badge&logoColor=white" alt="MagicaVoxel" />
-</p>
+<br>
 
-<p align="center"><strong>Workflow</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by: dennisdecol.de">
 </p>
