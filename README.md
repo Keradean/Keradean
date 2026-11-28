@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Dennis De Col: Game Developer, Web Developer, Linux & Self-Hosting">
+  <img src="assets/header.svg" width="100%" alt="Dennis De Col, staatlich anerkannter Informatiker: Spieleentwicklung, Webentwicklung, Linux und Self-Hosting">
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ Ich bin staatlich anerkannter Informatiker für Game- und Multimedia-Entwicklung
 <img src="assets/title-stack.svg" width="100%" alt="Tech-Stack">
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Game: Unity, C#, Blender, Aseprite, MagicaVoxel. Web: HTML, CSS, JavaScript, PHP, MySQL. System: Linux, Windows 10/11, Unraid, Docker. Workflow: Git, GitKraken, GitHub Projects, Claude, Claude Code">
+  <img src="assets/stack.svg" width="100%" alt="Game: Unity, C#, Blender, Aseprite, MagicaVoxel. Web: HTML, CSS, JavaScript, PHP, MySQL. System: Linux, Windows 10/11, Unraid, Docker, Tailscale. Workflow: Git, GitKraken, GitHub Projects, Claude, Claude Code">
 </p>
 
 <br>
@@ -57,5 +57,5 @@ Ich bin staatlich anerkannter Informatiker für Game- und Multimedia-Entwicklung
 <br>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by: dennisdecol.de">
+  <img src="assets/footer.svg" width="100%" alt="Danke fürs Vorbeischauen: dennisdecol.de">
 </p>
