@@ -78,6 +78,7 @@ class Svg:
         self.w, self.h, self.title, self.desc = w, h, title, desc
         self.parts = []
         self.used = {}
+        self.css = ""
 
     def text(self, x, y, s, font, size, color, spacing=0.0, anchor="start", upper=False):
         if upper:
@@ -94,7 +95,7 @@ class Svg:
         self.parts.append(s)
 
     def save(self, name):
-        styles = "".join(face(f, c) for f, c in self.used.items())
+        styles = "".join(face(f, c) for f, c in self.used.items()) + self.css
         svg = (
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}" role="img" aria-labelledby="t d">'
             f'<title id="t">{esc(self.title)}</title><desc id="d">{esc(self.desc)}</desc>'
@@ -116,6 +117,30 @@ def monogram(svg, x, y, h, color=FG):
     return 832.7 * s
 
 
+# Monogramm in drei Ebenen wie im Hero der Website, zeichnet sich beim Laden
+_hero = (SITE / "index.html").read_text(encoding="utf-8")
+HERO_MARK = re.search(r'<svg class="hero__mark".*?</svg>', _hero, re.S).group(0)
+DRAW_CSS = (
+    "@keyframes draw{to{stroke-dashoffset:0}}"
+    "@keyframes fill-in{to{fill-opacity:1;stroke-opacity:0}}"
+    f".mark path{{fill:{FG}}}"
+    "@media (prefers-reduced-motion:no-preference){"
+    f".mark path{{stroke:{FG};stroke-opacity:.75;stroke-width:1.4;vector-effect:non-scaling-stroke;"
+    "stroke-dasharray:1;stroke-dashoffset:1;fill-opacity:0;"
+    "animation:draw 1.5s cubic-bezier(.65,0,.35,1) var(--d) forwards,fill-in 1s cubic-bezier(.2,.8,.2,1) calc(var(--d) + 1.2s) forwards}"
+    ".mark__layer--oben{--d:.3s}.mark__layer--unten{--d:.65s}.mark__layer--c{--d:1s}}"
+)
+
+
+def monogram_drawn(svg, x, y, h):
+    w = h * 872 / 1271
+    inner = re.sub(r'^<svg class="hero__mark"', f'<svg class="mark" x="{x}" y="{y}" width="{w:.1f}" height="{h}"', HERO_MARK)
+    inner = inner.replace(' aria-hidden="true" focusable="false"', "")
+    svg.raw(inner)
+    svg.css += DRAW_CSS
+    return w
+
+
 def dot(svg, x, y, r=4, color=ACCENT):
     svg.raw(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{color}"/>')
 
@@ -133,7 +158,7 @@ def tags(svg, x, y, items, size=11, h=26, gap=8):
 # ---------- Header ----------
 s = Svg(1000, 260, "Dennis De Col", "Staatlich anerkannter Informatiker. Spieleentwicklung, Webentwicklung, Linux und Self-Hosting")
 card(s, 0, 0, 1000, 260)
-monogram(s, 70, 55, 150)
+monogram_drawn(s, 70, 45, 170)
 dot(s, 254, 92)
 s.text(268, 97, "Staatlich anerkannter Informatiker", "mono", 13, ACCENT, 0.16, upper=True)
 s.text(250, 160, "Dennis De Col", "serif", 68, FG, -0.02)
